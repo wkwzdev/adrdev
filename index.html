@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADR CHEATS - Elite Purple Ultra</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(-45deg,#0a0014,#1a0026,#140021,#1f0033);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    color:white;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.painel{
+    width:370px;
+    background:rgba(15,0,30,0.95);
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 0 60px #a020f0;
+    border:1px solid #a020f0;
+    backdrop-filter:blur(15px);
+}
+
+.logo{
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+    letter-spacing:3px;
+    color:#d580ff;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{text-shadow:0 0 10px #a020f0;}
+    to{text-shadow:0 0 25px #d580ff;}
+}
+
+.sub{
+    text-align:center;
+    font-size:12px;
+    color:#aaa;
+    margin-bottom:15px;
+}
+
+.status{
+    background:#200033;
+    border:1px solid #bb66ff;
+    padding:10px;
+    border-radius:12px;
+    text-align:center;
+    color:#bb66ff;
+    margin-bottom:15px;
+}
+
+.progress{
+    height:6px;
+    background:#140021;
+    border-radius:10px;
+    overflow:hidden;
+    margin-bottom:20px;
+}
+
+.bar{
+    height:100%;
+    width:0%;
+    background:linear-gradient(90deg,#a020f0,#d580ff);
+    animation:load 4s infinite;
+}
+
+@keyframes load{
+    0%{width:0%;}
+    50%{width:100%;}
+    100%{width:0%;}
+}
+
+.card{
+    background:#140021;
+    padding:15px;
+    border-radius:15px;
+    margin-bottom:18px;
+    border:1px solid #6a0dad;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#d580ff;
+    font-size:14px;
+}
+
+.option{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:10px;
+}
+
+.range{
+    margin-bottom:12px;
+}
+
+.range input{
+    width:100%;
+}
+
+.value{
+    text-align:right;
+    font-size:12px;
+    color:#d580ff;
+}
+
+.botao{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:15px;
+    font-weight:bold;
+    cursor:pointer;
+    background:linear-gradient(45deg,#a020f0,#d580ff);
+    color:black;
+    font-size:14px;
+    transition:0.3s;
+    box-shadow:0 0 25px #a020f0;
+}
+
+.botao:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 40px #d580ff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="painel">
+
+<div class="logo">ADR CHEATS</div>
+<div class="sub">Elite Purple Ultra Control</div>
+
+<div class="status">✔ Sistema Ativo - Performance Máxima</div>
+
+<div class="progress">
+<div class="bar"></div>
+</div>
+
+<div class="card">
+<h3>⚙ Configurações Premium</h3>
+
+<div class="option"><span>Modo Turbo</span><input type="checkbox"></div>
+<div class="option"><span>Ultra Performance</span><input type="checkbox"></div>
+<div class="option"><span>Estabilizador Pro</span><input type="checkbox"></div>
+<div class="option"><span>Redução de Latência</span><input type="checkbox"></div>
+<div class="option"><span>Otimização Inteligente</span><input type="checkbox"></div>
+
+</div>
+
+<div class="card">
+<h3>🎯 Ajustes Avançados</h3>
+
+<div class="range">
+<label>Sensibilidade</label>
+<input type="range" min="0" max="100" value="60" oninput="update(this,'sens')">
+<div class="value" id="sens">60</div>
+</div>
+
+<div class="range">
+<label>Precisão</label>
+<input type="range" min="0" max="100" value="75" oninput="update(this,'prec')">
+<div class="value" id="prec">75</div>
+</div>
+
+<div class="range">
+<label>Estabilidade</label>
+<input type="range" min="0" max="100" value="80" oninput="update(this,'stab')">
+<div class="value" id="stab">80</div>
+</div>
+
+</div>
+
+<button class="botao">ABRIR FREE FIRE</button>
+
+</div>
+
+<script>
+function update(slider,id){
+document.getElementById(id).innerText = slider.value;
+}
+</script>
+
+</body>
+</html>
